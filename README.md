@@ -22,6 +22,12 @@ Most teams start with brittle Zapier/n8n chains and giant prompts. I focus on wh
 
 ---
 
+### Featured Public Project
+
+- **[`environment`](https://github.com/Rohan09-09/environment)** — Reference architecture & tested TypeScript modules for a unified AI dev control plane (**`540k → 27k` tokens `-95%`** via on-demand `ToolSearch`, RAM-aware warm `Stand by` sessions, zero-trust PC + paired phone approval gates, `Shared Memory` secret guard, and animated dark-mode architecture SVGs).
+
+---
+
 ### Selected Engineering Highlights
 
 - Cut MCP context overhead from **`540,000 → 27,000 tokens`** per query (`-95%`) using on-demand tool schema lookup.
